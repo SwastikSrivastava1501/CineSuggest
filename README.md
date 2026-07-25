@@ -1,8 +1,7 @@
 # CineSuggest
+A movie recommender app built with Streamlit, cosine-similarity based recommendations, and TMDB posters.
 
 **🔗 Live Demo:** https://cinesuggest-lpozswpujsrf8wgjtdvogg.streamlit.app/
-
-A movie recommender app built with Streamlit, cosine-similarity based recommendations, and TMDB posters.
 
 ## Files
 - `app.py` — the Streamlit app
